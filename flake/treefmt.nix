@@ -2,7 +2,7 @@
   imports = [inputs.treefmt-nix.flakeModule];
 
   perSystem = _: {
-    treefmt.settings.global.excludes = [".tack/**"];
+    treefmt.settings.global.excludes = [".tack/*"];
 
     treefmt.programs = {
       # keep-sorted start
