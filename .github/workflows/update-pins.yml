@@ -1,5 +1,5 @@
 # yamllint disable rule:document-start
-name: update-tack-pins
+name: update-pins
 'on':
   workflow_dispatch:
   schedule:
@@ -8,7 +8,7 @@ permissions:
   contents: write
   pull-requests: write
 jobs:
-  pins:
+  update-pins:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
